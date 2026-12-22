@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Yuvraj2172/myleetcode/tree/master/0036-valid-sudoku) |
 | [0040-combination-sum-ii](https://github.com/Yuvraj2172/myleetcode/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/Yuvraj2172/myleetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Yuvraj2172/myleetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Yuvraj2172/myleetcode/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Yuvraj2172/myleetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/Yuvraj2172/myleetcode/tree/master/0118-pascals-triangle) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Yuvraj2172/myleetcode/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/Yuvraj2172/myleetcode/tree/master/0049-group-anagrams) |
 | [0165-compare-version-numbers](https://github.com/Yuvraj2172/myleetcode/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Yuvraj2172/myleetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0179-largest-number](https://github.com/Yuvraj2172/myleetcode/tree/master/0179-largest-number) |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Yuvraj2172/myleetcode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Yuvraj2172/myleetcode/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/Yuvraj2172/myleetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Yuvraj2172/myleetcode/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/Yuvraj2172/myleetcode/tree/master/0141-linked-list-cycle) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Yuvraj2172/myleetcode/tree/master/0166-fraction-to-recurring-decimal) |
@@ -550,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Yuvraj2172/myleetcode/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/Yuvraj2172/myleetcode/tree/master/0179-largest-number) |
 | [0368-largest-divisible-subset](https://github.com/Yuvraj2172/myleetcode/tree/master/0368-largest-divisible-subset) |
 | [0539-minimum-time-difference](https://github.com/Yuvraj2172/myleetcode/tree/master/0539-minimum-time-difference) |
