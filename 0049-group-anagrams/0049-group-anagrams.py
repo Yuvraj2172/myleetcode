@@ -8,7 +8,4 @@ class Solution:
                 mp[temp].append(s)
             else:
                 mp[temp] = [s]
-        ans = []
-        for key, value in mp.items():
-            ans.append(value)
-        return ans
+        return list(mp.values())
