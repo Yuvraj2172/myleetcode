@@ -1,15 +1,12 @@
 class Solution:
-    def longestConsecutive(self, arr: List[int]) -> int:
-        if len(arr) == 0:
-            return 0
-        arr = sorted(set(arr))
+    def longestConsecutive(self, nums: list[int]) -> int:
+        st = set(nums)
+        best = 0
 
-        ans, temp = 1,1
-
-        for i in range(1, len(arr)):
-            if arr[i] == arr[i-1] + 1:
-                temp +=1
-            else:
-                ans = max(temp, ans)
+        for x in st:
+            if x - 1 not in st:
                 temp = 1
-        return max(ans, temp)
+                while x + temp in st:
+                    temp = temp + 1
+                best = max(best, temp)
+        return best
