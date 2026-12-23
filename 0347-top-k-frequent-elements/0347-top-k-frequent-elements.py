@@ -4,13 +4,13 @@ class Solution:
         for ele in nums:
             mp[ele] = mp.get(ele, 0) + 1
         n = len(nums)
-        bucket = [[] for _ in range(n + 1)]
+        bucket = [[] for _ in range(n +1)]
 
-        for ele, freq in mp.items():
-            bucket[freq].append(ele)
-        
+        for key, value in mp.items():
+            bucket[value].append(key)
         ans = []
-        for count in range(len(bucket)-1, 0, -1):
+
+        for count in range(len(bucket)-1, 0 , -1 ):
             for num in bucket[count]:
                 if len(ans) == k:
                     return ans
